@@ -1,0 +1,186 @@
+{
+  "site": "adithyant.goatcounter.com",
+  "generatedAt": "2026-12-12T18:01:33.805Z",
+  "days": 30,
+  "start": "2026-11-13",
+  "end": "2026-12-12",
+  "daily": [
+    {
+      "day": "2026-11-13",
+      "visits": 0
+    },
+    {
+      "day": "2026-11-14",
+      "visits": 0
+    },
+    {
+      "day": "2026-11-15",
+      "visits": 0
+    },
+    {
+      "day": "2026-11-16",
+      "visits": 0
+    },
+    {
+      "day": "2026-11-17",
+      "visits": 0
+    },
+    {
+      "day": "2026-11-18",
+      "visits": 0
+    },
+    {
+      "day": "2026-11-19",
+      "visits": 0
+    },
+    {
+      "day": "2026-11-20",
+      "visits": 0
+    },
+    {
+      "day": "2026-11-21",
+      "visits": 0
+    },
+    {
+      "day": "2026-11-22",
+      "visits": 0
+    },
+    {
+      "day": "2026-11-23",
+      "visits": 0
+    },
+    {
+      "day": "2026-11-24",
+      "visits": 0
+    },
+    {
+      "day": "2026-11-25",
+      "visits": 0
+    },
+    {
+      "day": "2026-11-26",
+      "visits": 0
+    },
+    {
+      "day": "2026-11-27",
+      "visits": 0
+    },
+    {
+      "day": "2026-11-28",
+      "visits": 0
+    },
+    {
+      "day": "2026-11-29",
+      "visits": 0
+    },
+    {
+      "day": "2026-11-30",
+      "visits": 0
+    },
+    {
+      "day": "2026-12-01",
+      "visits": 0
+    },
+    {
+      "day": "2026-12-02",
+      "visits": 0
+    },
+    {
+      "day": "2026-12-03",
+      "visits": 0
+    },
+    {
+      "day": "2026-12-04",
+      "visits": 0
+    },
+    {
+      "day": "2026-12-05",
+      "visits": 0
+    },
+    {
+      "day": "2026-12-06",
+      "visits": 0
+    },
+    {
+      "day": "2026-12-07",
+      "visits": 0
+    },
+    {
+      "day": "2026-12-08",
+      "visits": 0
+    },
+    {
+      "day": "2026-12-09",
+      "visits": 0
+    },
+    {
+      "day": "2026-12-10",
+      "visits": 0
+    },
+    {
+      "day": "2026-12-11",
+      "visits": 0
+    },
+    {
+      "day": "2026-12-12",
+      "visits": 0
+    }
+  ],
+  "pages": [
+    {
+      "path": "/",
+      "title": "Adithyan T — Software Engineer",
+      "count": 4
+    }
+  ],
+  "clicks": [],
+  "referrers": [
+    {
+      "name": "",
+      "count": 4
+    }
+  ],
+  "locations": [
+    {
+      "name": "United States",
+      "count": 2
+    },
+    {
+      "name": "Canada",
+      "count": 1
+    },
+    {
+      "name": "United Kingdom",
+      "count": 1
+    }
+  ],
+  "sizes": [
+    {
+      "name": "Tablet",
+      "count": 2
+    },
+    {
+      "name": "Desktop",
+      "count": 2
+    }
+  ],
+  "browsers": [
+    {
+      "name": "Chrome",
+      "count": 4
+    }
+  ],
+  "systems": [
+    {
+      "name": "Windows",
+      "count": 3
+    },
+    {
+      "name": "Linux",
+      "count": 1
+    }
+  ],
+  "errors": [
+    "/stats/total: HTTP 404 <!DOCTYPE html> <html lang=\"en\"> <head> <meta http-equiv=\"Content-Type\" content=\"text/html; charset=utf-8\"> <meta name=\"viewport\" content=\"width=device-width, i"
+  ]
+}
